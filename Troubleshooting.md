@@ -1,0 +1,1 @@
+* After installing MOVO software on a new Ubuntu desktop, we could not reboot the computer. We followed [this link](https://askubuntu.com/questions/503704/ubuntu-14-04-cannot-start-after-upgrade) that eventually fixed this problem.
