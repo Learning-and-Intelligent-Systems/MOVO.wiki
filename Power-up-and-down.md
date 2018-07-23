@@ -1,3 +1,14 @@
+## Power up MOVO
+Before powering up MOVO, please
+* login the development computer (Shakey for LIS);
+* make sure no object is within 1 square meter in front of MOVO so that when its arms move in any direction, no collision can happen;
+* stand behind MOVO on a flat surface;
+* make sure the E-Stop (red button on the back of MOVO) is disengaged before starting up. One can disengage the E-Stop by twisting the E-Stop a little bit (10-degree angle at most) to the right until the button pops out.
+
+Then click the silver power button on the back of MOVO. If the button starts blinking yellow and green colors, MOVO is powering up. MOVO's arm will move while powering up, so please DO NOT stand in front of it during the powering up process.
+
+While MOVO is powering up, please walk safely to the development computer (Shakey) and check if the Wifi is connected to MoVoWifi. If not, check if 
+
 ## Power down MOVO
 Before you begin to power down, you should 
 * make sure the charger is tightly connected to MOVO and the charging lights on the right side of MOVO is blinking green LED lights like a wave;
