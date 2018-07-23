@@ -7,7 +7,7 @@ Before powering up MOVO, please
 
 Then click the silver power button on the back of MOVO. If the button starts blinking yellow and green colors, MOVO is powering up. MOVO's arm will move while powering up, so please DO NOT stand in front of it during the powering up process.
 
-While MOVO is powering up, please walk safely to the development computer (Shakey) and check if the Wifi is connected to MoVoWifi. If not, check if 
+While MOVO is powering up, please walk safely to the development computer (Shakey) and check if the Wifi is connected to MoVoWifi. If not, check if the power-up process finished by either looking at the light around the silver button (is yellow and green switching?) or attach a monitor to MOVO via its HDMI port on its back.
 
 ## Power down MOVO
 Before you begin to power down, you should 
