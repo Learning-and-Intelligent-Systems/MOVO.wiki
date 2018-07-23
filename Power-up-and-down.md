@@ -5,7 +5,7 @@ Before powering up MOVO, please
 * stand behind MOVO on a flat surface;
 * make sure the E-Stop (red button on the back of MOVO) is disengaged before starting up. One can disengage the E-Stop by twisting the E-Stop a little bit (10-degree angle at most) to the right until the button pops out.
 
-Then click the silver power button on the back of MOVO. If the button starts blinking yellow and green colors, MOVO is powering up. MOVO's arm will move while powering up, so please DO NOT stand in front of it during the powering up process.
+Then click the silver power button on the back of MOVO. If the button starts blinking yellow or green colors, MOVO is powering up. MOVO's arm will move drastically while powering up, so please DO NOT stand in front of it during the powering up process.
 
 While MOVO is powering up, please walk safely to the development computer (Shakey) and check if the Wifi is connected to MoVoWifi. If not, check if the power-up process finished by either looking at the light around the silver button (is yellow and green switching?) or attach a monitor to MOVO via its HDMI port on its back.
 
