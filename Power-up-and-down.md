@@ -2,6 +2,8 @@
 Before powering up MOVO, please
 * login the development computer (Shakey for LIS);
 * make sure no object is within 1 square meter in front of MOVO so that when its arms move in any direction, no collision can happen;
+* make sure the gripper is not touching the ground by twisting its arms up;
+![gripper pose before powering up](https://github.com/Learning-and-Intelligent-Systems/MOVO/blob/master/wiki_stuff/gripper_powering_up.jpg)
 * stand behind MOVO on a flat surface;
 * make sure the E-Stop (red button on the back of MOVO) is disengaged before starting up. One can disengage the E-Stop by twisting the E-Stop a little bit (10-degree angle at most) to the right until the button pops out.
 
