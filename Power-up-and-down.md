@@ -17,9 +17,11 @@ Before you begin to power down, you should
 * make sure no object is within 1 square meter in front of MOVO so that when its arms move in any direction, no collision can happen.
 
 While you are powering down MOVO, please 
-* click the silver button behind MOVO by pushing down the button for 1 second (if you push down for < 1 second, it won't shut down);
-* then, immediately move yourself to the front of MOVO and hold its front of arms or hands because the arms will drop while shutting down;
-* adjust how you hold MOVO arms to prevent them from colliding with each other, with MOVO's skin, and with the ground;
-* cradle MOVO arms with your hands and arms if necessary. 
+1.  (this step is optional) push the E-Stop yellow button; go to 3,
+2. click the silver button behind MOVO by pushing down the button for 1 second (if you push down for < 1 second, it won't shut down; if you did correctly, the button will blink red lights);
+3. then, immediately move yourself to the front of MOVO and hold its front of arms or hands because the arms will drop while shutting down;
+4. adjust how you hold MOVO arms to prevent them from colliding with each other, with MOVO's skin, and with the ground;
+5. cradle MOVO arms with your hands and arms if necessary;
+6. if you did step 1, only do step 2 and stop.
 
 Make sure it is powered down by checking the color of the silver button on the back. If there is no light, MOVO is powered off; otherwise, repeat the power down process from the beginning of this section.
