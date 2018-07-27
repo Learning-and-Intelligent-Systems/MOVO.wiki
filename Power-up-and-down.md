@@ -24,6 +24,7 @@ While you are powering down MOVO, please
 3. then, immediately move yourself to the front of MOVO and hold its front of arms or hands because the arms will drop while shutting down;
 4. adjust how you hold MOVO arms to prevent them from colliding with each other, with MOVO's skin, and with the ground;
 5. cradle MOVO arms with your hands and arms if necessary;
-6. if you did step 1, only do step 2 and stop.
+6. if you did step 1, only do step 2 and stop;
+7. make sure the gripper is not touching the ground by twisting its arms up (see the picture attached).
 
 Make sure it is powered down by checking the color of the silver button on the back. If there is no light, MOVO is powered off; otherwise, repeat the power down process from the beginning of this section.
