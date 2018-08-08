@@ -6,15 +6,14 @@ If we restart Shakey, the driver may need to reenact again. The following approa
 
 type the password of admin1 
 
-`cd /home/admin1/Software/usb_wifi/T9UH_linux_v4.3.21.1_24835.20171031
+`cd /home/admin1/Software/usb_wifi/T9UH_linux_v4.3.21.1_24835.20171031`
 
-make clean
+`make clean`
 
-make
+`make`
 
-sudo cp 8814au.ko /lib/modules/4.4.0-131-generic/kernel/drivers/net/wireless/
+`sudo cp 8814au.ko /lib/modules/4.4.0-131-generic/kernel/drivers/net/wireless/`
 
-sudo depmod –a
+`sudo depmod –a`
 
-sudo modprobe 8814au
-`
+`sudo modprobe 8814au`
