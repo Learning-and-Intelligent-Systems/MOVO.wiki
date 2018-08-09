@@ -28,3 +28,17 @@
 **Solution**: 
 
 `sudo ln -s /opt/ros/indigo/include/opencv-3.1.0-dev/ /usr/include/opencv-3.1.0-dev`
+
+* During catkin_make at movo_ws, a warning of cuda 9.0 shows up and "make -j48 -l48" failed.
+
+**Solution**: Uninstall Cuda 9.0 by something like 
+
+`sudo apt-get remove cuda*`
+
+and install Cuda 8.0 with the following code from [this link](https://devtalk.nvidia.com/default/topic/969319/cuda-setup-and-installation/ubuntu-14-04-cuda-8-driver-repo-does-not-support-pascal-/).
+```
+wget http://developer.download.nvidia.com/compute/cuda/repos/ubuntu1404/x86_64/cuda-repo-ubuntu1404_8.0.44-1_amd64.deb
+sudo dpkg -i cuda-repo-ubuntu1404_8.0.44-1_amd64.deb
+sudo apt-get update
+sudo apt-get install cuda
+```
