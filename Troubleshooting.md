@@ -7,6 +7,6 @@
 
 > You might encounter the following error during the make process: Could not find a package configuration file provided by "Eigen3" with any of the following names: Eigen3Config.cmake eigen3-config.cmake
 
-Make sure the FindEigen3.cmake file is in your cmake folder. The Eigen3 installer assumes the system uses cmake-2.8: sudo cp /usr/share/cmake-2.8/Modules/FindEigen3.cmake /usr/share/<cmake-your_version>/Modules/
+> Make sure the FindEigen3.cmake file is in your cmake folder. The Eigen3 installer assumes the system uses cmake-2.8: sudo cp /usr/share/cmake-2.8/Modules/FindEigen3.cmake /usr/share/<cmake-your_version>/Modules/
 
 * CMake error on opencv_xphoto. 
