@@ -22,4 +22,5 @@ Solution: first download package
     * The installation package was faulty and references files it does not provide.
 ```    
 Solution: 
+
 `sudo ln -s /opt/ros/indigo/include/opencv-3.1.0-dev/ /usr/include/opencv-3.1.0-dev`
