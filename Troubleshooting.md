@@ -10,3 +10,11 @@
 > Make sure the FindEigen3.cmake file is in your cmake folder. The Eigen3 installer assumes the system uses cmake-2.8: sudo cp /usr/share/cmake-2.8/Modules/FindEigen3.cmake /usr/share/<cmake-your_version>/Modules/
 
 * CMake error on opencv_xphoto. 
+> CMake Error in movo_common/movo_third_party/iai_kinect2/kinect2_viewer/CMakeLists.txt:
+  Imported target "opencv_xphoto" includes non-existent path
+    "/usr/include/opencv-3.1.0-dev/opencv"
+  in its INTERFACE_INCLUDE_DIRECTORIES.  Possible reasons include:
+  * The path was deleted, renamed, or moved to another location.
+  * An install or uninstall procedure did not complete successfully.
+  * The installation package was faulty and references files it does not
+  provide.
