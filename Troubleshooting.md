@@ -1,14 +1,14 @@
 * After installing MOVO software on a new Ubuntu desktop, we could not reboot the computer. 
 
-Solution: We followed [this link](https://askubuntu.com/questions/503704/ubuntu-14-04-cannot-start-after-upgrade) to reinstall ubuntu-desktop that eventually fixed this problem.
+**Solution**: We followed [this link](https://askubuntu.com/questions/503704/ubuntu-14-04-cannot-start-after-upgrade) to reinstall ubuntu-desktop that eventually fixed this problem.
 
 * Shakey does not support Wifi. 
 
-Solution: We purchased [TP-Link Archer T9UH AC1900 High Gain Dual Band USB Wireless WiFi Network Adapter for PC](https://www.amazon.com/dp/B01GE9QS0G/ref=twister_B078HCN1YG?_encoding=UTF8&psc=1). Shakey is on Ubuntu 14.04.5, kernel 4.4.0-130-generic and it did not recognize the Wifi adapter automatically. A driver is needed for such an adapter and it is available [here](https://www.tp-link.com/en/download/Archer-T9UH_V1.html#Driver). After installing the driver, the Wifi adapter worked smoothly with MoVoWifi.
+**Solution**: We purchased [TP-Link Archer T9UH AC1900 High Gain Dual Band USB Wireless WiFi Network Adapter for PC](https://www.amazon.com/dp/B01GE9QS0G/ref=twister_B078HCN1YG?_encoding=UTF8&psc=1). Shakey is on Ubuntu 14.04.5, kernel 4.4.0-130-generic and it did not recognize the Wifi adapter automatically. A driver is needed for such an adapter and it is available [here](https://www.tp-link.com/en/download/Archer-T9UH_V1.html#Driver). After installing the driver, the Wifi adapter worked smoothly with MoVoWifi.
 
 * catkin_make in movo_ws reports missing eigen3 package despite that libeigen3-dev was installed. 
 
-Solution: first download package
+**Solution**: first download package
 `hg clone https://bitbucket.org/eigen/eigen/`, then follow this [link](https://askubuntu.com/questions/860207/how-to-install-eigen-3-3-in-ubuntu-14-04) to install it.
 
 > You might encounter the following error during the make process: Could not find a package configuration file provided by "Eigen3" with any of the following names: Eigen3Config.cmake eigen3-config.cmake
@@ -25,6 +25,6 @@ Solution: first download package
     * The installation package was faulty and references files it does not provide.
 ```    
 
-Solution: 
+**Solution**: 
 
 `sudo ln -s /opt/ros/indigo/include/opencv-3.1.0-dev/ /usr/include/opencv-3.1.0-dev`
