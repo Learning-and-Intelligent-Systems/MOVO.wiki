@@ -39,8 +39,7 @@ We have a router set up in our lab.  We configured the router to assign static I
 ------------------------------------------------
 
 # etc/network/interfaces
-
-<code>
+```
 auto lo
 iface lo inet loopback
 
@@ -54,9 +53,7 @@ auto wlan0
 iface wlan0 inet dhcp
   wpa-ssid "ROUTER-SSID"
   wpa-psk "ROUTER-PASSWORD"
-
-</code>
-
+```
 
 
 
