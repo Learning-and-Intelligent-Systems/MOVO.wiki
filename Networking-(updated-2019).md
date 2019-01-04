@@ -38,11 +38,25 @@ We have a router set up in our lab.  We configured the router to assign static I
 
 ------------------------------------------------
 
-# etc/network/interfaces
+## Removing the pseudo-router and telling the robot to use the new router
+
+The robot is currently configured to broadcast a wireless network rather than connect to one.  I removed this feature and set the robot to connect to the room router.
+
+
+I logged onto movo2 using using a mouse, keyboard, and monitor plugged into the back of the machine.  Then, I modified the network by editing the network interfaces file for both movo1 and movo2.  By modifying the network interfaces file, I was able to reset them to have their ip's set by the router's dhcp server. Originally I did option 1 listed below, but settled upon option 2 so that the robots could communicate when not connected to the router.
+
+### /etc/network/interfaces
 ```
 auto lo
 iface lo inet loopback
 
+#OPTION 1: automatically set ip from server 
+auto eth0
+allow-hotplug eth0
+iface eth0 inet dhcp
+
+
+#OPTION 2: Set IP directly
 auto eth0
 iface eth0 inet static
   address 10.66.171.1
@@ -55,5 +69,44 @@ iface wlan0 inet dhcp
   wpa-psk "ROUTER-PASSWORD"
 ```
 
+Note: the first time I did this, I was lost movo1 because its address was automatically set by the router.  To recover movo1's IP, I had to log into my router and look at what devices were connected to it.  Oops!  In retrospect, I should have logged the mac addresses first - then told the router which IP addresses to assign them to. :)
 
 
+I don't recall the exact order of these operations, but I modified the network interfaces file, removed the bridge, and then removed the dhcp-server.  The following shows how to remove the bridge and dhcp-server.
+
+
+First, I removed the the bridge:
+
+```
+sudo ifdown br0
+sudo brctl delbr br0
+```
+
+Then remove the dhcp-server:
+
+```
+ apt-get remove isc-dhcp-server
+```
+
+-------------------------
+
+### Some lingering weirdness
+
+So movo1 has some program called rfkill that sets a software block for using wlan0.  You can see it is blocked by running
+```sudo rfkill list all ```
+
+You can also unblock it with:
+``` sudo rfkill unblock all```
+
+Additionally, I am running more tests to verify things work when not connected to the router.  I am definitely able to access the sensor data from the lidars but I cannot run the current boot up because the scripts check for br0 to be configured.
+
+Stay tuned!
+
+
+
+--------------------------
+
+
+### What I tried to do, but it failed
+
+Initially I set up movo1 and movo2 to receive a static IP from our building.  This is the way our pr2 is configured.    This worked - in the sense that I could ssh into the separate machines fine.  What doesn't work is that the peripherals (lidars, vector, and arms) are set to communicate on some 10.66.171.* ip number.  I do not know how to reconfigure them to use a different ip address so I could not go further in this route. 
