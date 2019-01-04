@@ -1,0 +1,9 @@
+# Create a new user on movo
+
+The following commands create a new account, set a password, and add a home directory:
+
+```
+sudo useradd ari
+sudo passwd ari
+sudo mkhomedir_helper ari
+```
