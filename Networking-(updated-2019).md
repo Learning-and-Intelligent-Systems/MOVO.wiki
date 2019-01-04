@@ -90,6 +90,7 @@ Then remove the dhcp-server:
 
 -------------------------
 
+
 ### Some lingering weirdness
 
 So movo1 has some program called rfkill that sets a software block for using wlan0.  You can see it is blocked by running
@@ -103,10 +104,15 @@ Additionally, I am running more tests to verify things work when not connected t
 Stay tuned!
 
 
-
---------------------------
-
+-----
 
 ### What I tried to do, but it failed
 
 Initially I set up movo1 and movo2 to receive a static IP from our building.  This is the way our pr2 is configured.    This worked - in the sense that I could ssh into the separate machines fine.  What doesn't work is that the peripherals (lidars, vector, and arms) are set to communicate on some 10.66.171.* ip number.  I do not know how to reconfigure them to use a different ip address so I could not go further in this route. 
+
+-------
+
+
+Acknowledgements:
+Thanks for the hacking support and company Ilia! @ http://ilia.hackartscience.com/
+
