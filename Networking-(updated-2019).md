@@ -103,7 +103,13 @@ Additionally, I am running more tests to verify things work when not connected t
 
 Stay tuned!
 
+-----
 
+# Modifications to movo bringup
+
+ There is a networking bash script that is run that checks for the bridge located at ```kinova-movo/movo_network/movo_network_config.bash```.
+
+I simply modified ```export ROBOT_NETWORK=br0``` to ```export ROBOT_NETWORK=eth0```.
 -----
 
 ### What I tried to do, but it failed
