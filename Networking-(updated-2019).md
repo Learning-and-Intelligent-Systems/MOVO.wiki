@@ -109,7 +109,22 @@ Stay tuned!
 
  There is a networking bash script that is run that checks for the bridge located at ```kinova-movo/movo_network/movo_network_config.bash```.
 
-I simply modified ```export ROBOT_NETWORK=br0``` to ```export ROBOT_NETWORK=eth0```.
+I modified ```export ROBOT_NETWORK=br0``` to ```export ROBOT_NETWORK=eth0```.
+
+
+This change does not propogate to the ```movo-core``` service!   To fix the ```movo-core``` service, you have to reinstall movo-core.  Prior to doing that, resource your ```.bashrc``` file and make sure there is no "device br0 not found" error.  Then, use the following to update the movo-core service.
+
+
+In ```kinova-movo/movo_robot/movo_bringup/scripts/``` there is an ```uninstall_movo_core``` and ```install_movo_core``` script.  
+
+First, uninstall movo-core:
+```./uninstall_movo_core```
+
+Then install movo-core:
+```install_movo_core```.
+
+
+
 -----
 
 ### What I tried to do, but it failed
