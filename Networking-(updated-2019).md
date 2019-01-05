@@ -125,6 +125,38 @@ Then install movo-core:
 
 
 
+----------
+### Kinect2 Speed
+
+With a desktop computer connected to the router and the robot still physically connected to the router I tested the speed I received messages from the kinect 2. I am getting around 30hz for the SD image and 15 hz for the SD point cloud data from the kinect2. See rostopic hz messages below:
+
+```
+ari@ariadne:~$ rostopic hz /kinect2/sd/image_color_rect
+subscribed to [/kinect2/sd/image_color_rect]
+average rate: 28.559
+	min: 0.027s max: 0.061s std dev: 0.00700s window: 19
+average rate: 29.373
+	min: 0.027s max: 0.061s std dev: 0.00470s window: 49
+average rate: 29.644
+	min: 0.027s max: 0.061s std dev: 0.00406s window: 79
+average rate: 29.728
+	min: 0.027s max: 0.061s std dev: 0.00362s window: 109
+
+
+ari@ariadne:~$ 
+ari@ariadne:~$ rostopic hz /kinect2/sd/points
+subscribed to [/kinect2/sd/points]
+average rate: 16.421
+	min: 0.059s max: 0.063s std dev: 0.00139s window: 6
+average rate: 16.675
+	min: 0.058s max: 0.063s std dev: 0.00117s window: 23
+average rate: 16.679
+	min: 0.058s max: 0.063s std dev: 0.00114s window: 39
+average rate: 16.680
+	min: 0.058s max: 0.063s std dev: 0.00109s window: 56
+```
+
+
 -----
 
 ### What I tried to do, but it failed
