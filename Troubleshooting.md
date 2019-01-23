@@ -1,4 +1,4 @@
-### I turned on the robot but it didn't recalibrate
+### I turned on the robot but it didn't move through the startup procedure
 
 I had this weird issue where the robot was not recalibrating and I got many error messages about the kinect bridge.
 
