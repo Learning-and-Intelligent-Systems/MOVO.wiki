@@ -7,5 +7,6 @@ sudo useradd ari
 sudo passwd ari
 sudo mkhomedir_helper ari
 sudo usermod -a -G movo,video,adm,cdrom,plugdev,netdev,lpadmin,sambashare ari
+sudo visudo # add ari ALL=(ALL) NOPASSWD to bottom of file
 
 ```
