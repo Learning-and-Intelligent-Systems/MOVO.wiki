@@ -6,4 +6,6 @@ The following commands create a new account, set a password, and add a home dire
 sudo useradd ari
 sudo passwd ari
 sudo mkhomedir_helper ari
+sudo usermod -a -G movo,video,adm,cdrom,plugdev,netdev,lpadmin,sambashare ari
+
 ```
