@@ -108,11 +108,6 @@ sudo apt-get remove wpasupplicant
 sudo apt-get remove network-manager
 ``` 
 
-
-Additionally, I am running more tests to verify things work when not connected to the router.  I am definitely able to access the sensor data from the lidars but I cannot run the current boot up because the scripts check for br0 to be configured.
-
-Stay tuned!
-
 -----
 
 # Modifications to movo bringup
