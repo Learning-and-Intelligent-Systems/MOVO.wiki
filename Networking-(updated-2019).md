@@ -184,7 +184,26 @@ average rate: 16.680
 With a desktop computer connected to the router and the robot connected to the router over 5G wifi, I got around 30hz for the SD image and 6 hz for the SD point cloud data from the kinect2. See rostopic hz messages below:
 
 ```
-tmp
+ari@ariadne:~$ rostopic hz /kinect2/sd/points
+subscribed to [/kinect2/sd/points]
+average rate: 6.022
+    min: 0.151s max: 0.191s std dev: 0.01265s window: 7
+average rate: 6.454
+    min: 0.139s max: 0.191s std dev: 0.01424s window: 14
+average rate: 6.481
+    min: 0.139s max: 0.191s std dev: 0.01190s window: 21
+average rate: 6.543
+    min: 0.139s max: 0.191s std dev: 0.01086s window: 27
+
+ari@ariadne:~$
+ari@ariadne:~$ rostopic hz /kinect2/sd/image_color_rect/compressed
+subscribed to [/kinect2/sd/image_color_rect/compressed]
+average rate: 29.344
+    min: 0.026s max: 0.044s std dev: 0.00483s window: 17
+average rate: 30.019
+    min: 0.016s max: 0.044s std dev: 0.00497s window: 47
+average rate: 29.972
+    min: 0.016s max: 0.045s std dev: 0.00469s window: 77
 
 ```
 
