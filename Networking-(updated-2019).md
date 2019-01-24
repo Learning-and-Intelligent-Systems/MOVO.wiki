@@ -93,11 +93,14 @@ Then remove the dhcp-server:
 
 ### Some lingering weirdness
 
-So movo1 has some program called rfkill that sets a software block for using wlan0.  You can see it is blocked by running
-```sudo rfkill list all ```
+> So movo1 has some program called rfkill that sets a software block for using wlan0.  You can see it is blocked by running
+> ```sudo rfkill list all ```
 
-You can also unblock it with:
-``` sudo rfkill unblock all```
+> You can also unblock it with:
+> ``` sudo rfkill unblock all```
+
+It looks like the network manager was disabling the wifi.  To fix this, I used `nmcli nm wifi on ` to enable the wifi.  I added this to the bootup script `/etc/rc.local` to always enable the wifi.
+
 
 Additionally, I am running more tests to verify things work when not connected to the router.  I am definitely able to access the sensor data from the lidars but I cannot run the current boot up because the scripts check for br0 to be configured.
 
