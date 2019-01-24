@@ -99,7 +99,14 @@ Then remove the dhcp-server:
 > You can also unblock it with:
 > ``` sudo rfkill unblock all```
 
-It looks like the network manager was disabling the wifi.  To fix this, I used `nmcli nm wifi on ` to enable the wifi.  I added this to the bootup script `/etc/rc.local` to always enable the wifi.
+It looks like the network manager was disabling the wifi.  To fix this, I used `nmcli nm wifi on ` to enable the wifi.  I added this to the bootup script `/etc/rc.local` to always enable the wifi.  
+
+On movo2, I was having trouble automatically connecting to the wifi so I ended removing the network manager and wpasupplicant:
+
+```
+sudo apt-get remove wpasupplicant
+sudo apt-get remove network-manager
+``` 
 
 
 Additionally, I am running more tests to verify things work when not connected to the router.  I am definitely able to access the sensor data from the lidars but I cannot run the current boot up because the scripts check for br0 to be configured.
@@ -126,10 +133,25 @@ First, uninstall movo-core:
 Then install movo-core:
 ```install_movo_core```.
 
+--------
+
+
+### Using wifi for internet access and ethernet for robot only stuff
+I added to the rc.local init scripts in `/etc/rc.local` to 
+
+1.  Use eth0 to only access 10.66.171.{1,2,5,8,9,15,16} 
+2.  Use wlan0 for everything else
+
+Movo1 and movo2 have different ip address, thus the rc scripts are slightly different.  You can find their init scripts here:
+
+* [rc.local.movo1](https://github.com/Learning-and-Intelligent-Systems/MOVO/blob/master/system_admin/rc.local.movo1)
+* [rc.local.movo2](https://github.com/Learning-and-Intelligent-Systems/MOVO/blob/master/system_admin/rc.local.movo2)
+
+I also created some helper scripts to reset the networking to use the [ethernet](https://github.com/Learning-and-Intelligent-Systems/MOVO/blob/master/system_admin/use_ethernet) or just use [wifi](https://github.com/Learning-and-Intelligent-Systems/MOVO/blob/master/system_admin/use_wifi).
 
 
 ----------
-### Kinect2 Speed
+### Kinect2 Speed via ethernet
 
 With a desktop computer connected to the router and the robot still physically connected to the router I tested the speed I received messages from the kinect 2. I am getting around 30hz for the SD image and 15 hz for the SD point cloud data from the kinect2. See rostopic hz messages below:
 
@@ -162,11 +184,23 @@ average rate: 16.680
 
 -----
 
+### Kinect2 Speed via wifi
+
+With a desktop computer connected to the router and the robot connected to the router over 5G wifi, I got around 30hz for the SD image and 6 hz for the SD point cloud data from the kinect2. See rostopic hz messages below:
+
+```
+tmp
+
+```
+
+-----
+
 ### What I tried to do, but it failed
 
 Initially I set up movo1 and movo2 to receive a static IP from our building.  This is the way our pr2 is configured.    This worked - in the sense that I could ssh into the separate machines fine.  What doesn't work is that the peripherals (lidars, vector, and arms) are set to communicate on some 10.66.171.* ip number.  I do not know how to reconfigure them to use a different ip address so I could not go further in this route. 
 
 -------
+
 
 
 Acknowledgements:
