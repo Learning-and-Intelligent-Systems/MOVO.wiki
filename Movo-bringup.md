@@ -121,6 +121,15 @@ To fix this, I did:
 
 -----
 
+# View robot information on your computer
+
+On your personal computer do:
+
+`roslaunch lis_movo_pkg view_robot.launch `
+
+This should launch an rviz window that shows the robot in its current position.
+
+----
 
 
 
