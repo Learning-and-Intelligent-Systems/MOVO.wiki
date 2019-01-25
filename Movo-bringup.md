@@ -108,6 +108,16 @@ You can also use
  
 
 
+### I turned on the robot but it didn't move through the startup procedure
+
+I had this weird issue where the robot was not recalibrating and I got many error messages about the kinect bridge.
+
+To fix this, I did:
+
+1. ```movostop``` on movo1 and movo2
+2. ```pkill -9 python``` on movo1 and movo2
+3. Restarted movo-core with ```movostart``` on movo2
+
 
 -----
 
