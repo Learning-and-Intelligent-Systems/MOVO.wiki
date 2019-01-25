@@ -56,5 +56,9 @@ For extra information on turning on the robot look at the following movo resourc
 
 -------
 
+# Test connection to the robot
+
+`ping 10.66.171.1`
+
 
 
