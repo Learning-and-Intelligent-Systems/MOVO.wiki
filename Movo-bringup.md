@@ -64,7 +64,7 @@ For extra information on turning on the robot look at the following movo resourc
 
 -------
 
-# Test connection to the robot
+# Test connection to the robot and log in
 
 `ping 10.66.171.1`
 
@@ -77,6 +77,36 @@ or
 
 
 If this didn't work ask ari for help.
+
+
+### SSH into the robot
+
+Connect to the robot using ssh.
+
+First set up your ssh keys:
+
+```
+ssh-keygen -t rsa
+ssh-copy-id movo@movo2
+ssh-copy-id movo@movo1
+ssh movo@movo2
+```
+You should now be able to connect to the movo without using the password.
+
+
+------
+
+# Launch movo bringup
+
+Use `movostart` to launch the bringup scripts and `movostop` to stop the robot bringup scripts.  To look at errors you can use `movochk`.
+
+
+You can also use
+
+`roslaunch movo_bringup movo_system.launch`
+
+ 
+
 
 
 -----
