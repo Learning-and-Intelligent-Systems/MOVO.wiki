@@ -1,0 +1,22 @@
+# update your ~/.bashrc
+Add the following lines to the end of your `.bashrc`
+```
+
+usepr2(){
+    echo "setting robot to pr2"
+    export ROS_MASTER_URI=http://pr2mm1.csail.mit.edu:11311
+    export ROBOT=pr2
+    }
+
+usesim(){
+    echo "setting robot to simulator"
+    export ROS_MASTER_URI=http://localhost:11311
+    export ROBOT=sim
+    }
+
+usemovo(){
+    echo "setting robot to simulator"
+    export ROS_MASTER_URI=http://10.66.171.1:11311
+    export ROBOT=MOVO
+    }
+```
