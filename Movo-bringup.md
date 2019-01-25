@@ -2,11 +2,10 @@
 
 Download the lis custom `movo_ws` here and folllow the installation instructions:
 
-[https://github.com/Learning-and-Intelligent-Systems/movo_ws]
+[movo_ws](https://github.com/Learning-and-Intelligent-Systems/movo_ws)
 
 
 ------------
-
 # Connect to the LIS router
 
 Connect using wifi to `LIS` or `LIS_5G` network or connect directly via ethernet to the router.  
@@ -37,6 +36,7 @@ usemovo(){
     export ROS_MASTER_URI=http://10.66.171.1:11311
     export ROBOT=MOVO
     }
+
 ```
 
 With this you can type `usemovo` to connect with the robot or `usesim` to use gazebo on your local computer.
@@ -48,8 +48,8 @@ With this you can type `usemovo` to connect with the robot or `usesim` to use ga
 
 For extra information on turning on the robot look at the following movo resources:
 
-*  [https://github.com/Kinovarobotics/kinova-movo/wiki/2.-How-Tos]
-*  [https://kinovarobotics.github.io/kinova-movo/]
+*  [how to](https://github.com/Kinovarobotics/kinova-movo/wiki/2.-How-Tos)
+*  [movo docs](https://kinovarobotics.github.io/kinova-movo/)
 
 
 
