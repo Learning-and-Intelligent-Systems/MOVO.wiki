@@ -39,6 +39,14 @@ usemovo(){
 
 ```
 
+
+Add the following to `/etc/hosts`:
+
+```
+10.66.171.1 MOVO2
+10.66.171.2 MOVO1
+```
+
 With this you can type `usemovo` to connect with the robot or `usesim` to use gazebo on your local computer.
 
 
@@ -59,6 +67,21 @@ For extra information on turning on the robot look at the following movo resourc
 # Test connection to the robot
 
 `ping 10.66.171.1`
+
+If you have updated your `/etc/hosts` file you should be able to do:
+
+`ping movo1`
+
+or 
+`ping movo2`.
+
+
+If this didn't work ask ari for help.
+
+
+-----
+
+
 
 
 
